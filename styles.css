@@ -56,6 +56,7 @@ button {
   width: 77px;
   background-color: rgba(217, 217, 217, 1);
   border: transparent;
+  border-radius: 40px;
   color: black;
   font-size: larger;
   font-weight:bolder;

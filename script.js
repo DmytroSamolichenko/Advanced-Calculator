@@ -57,3 +57,8 @@ btn_0.addEventListener('click', function () {
 })
 
 
+// Clear button
+
+btn_clear.addEventListener('click', function () {
+  monitorText.textContent = 0;
+})
